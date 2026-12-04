@@ -1,7 +1,7 @@
 # Nykaa Sales & Customer Analytics Dashboard
 ## 📊 Dashboard Preview
 
-![Nykaa Power BI Dashboard](C:\Users\hp\Downloads\Nykaa Dataset\NYKAA_Dashboard_Image.png)
+![Nykaa Power BI Dashboard](Nykaa Dataset\NYKAA_Dashboard_Image.png)
 
 ### Dashboard Highlights
 
