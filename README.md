@@ -1,4 +1,15 @@
 # Nykaa Sales & Customer Analytics Dashboard
+## 📊 Dashboard Preview
+
+![Nykaa Power BI Dashboard](images/dashboard.png)
+
+### Dashboard Highlights
+
+- Total Sales: ₹2.18M
+- New Customers: 2K
+- Repeat Customers: 603
+- Repeat Rate: 30.15%
+- Customer Acquisition Cost: ₹298.725
 
 ## Project Overview
 
@@ -89,3 +100,5 @@ MCA Student | Aspiring Data Analyst
 ---
 
 If you find this project useful, feel free to explore the dashboard and datasets.
+
+
